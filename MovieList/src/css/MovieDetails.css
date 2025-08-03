@@ -1,0 +1,53 @@
+.delete-button {
+  background-color: red;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.delete-button:hover {
+  background-color: darkred;
+}
+
+.movie-details {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.details-poster {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.details-info {
+  flex: 1;
+}
+
+.star-rating {
+  margin-top: 10px;
+  font-size: 1.5rem;
+}
+
+.star {
+  color: lightgray;
+}
+
+.star.filled {
+  color: gold;
+}
+
+.delete-btn {
+  margin-top: 20px;
+  padding: 0.5rem 1rem;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
